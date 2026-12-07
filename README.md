@@ -1,7 +1,3 @@
-Практична робота: сайт-портфоліо фотографа (варіант 13)
-
-Сайт можна відкрити через index.html або за посиланням: https://sayddii.github.io/website/
-
 Секції: Header, Hero, Projects, About, Gallery, Contacts, Footer.
 Акцентний колір: #588157
 
