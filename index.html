@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Марко Лісовий — портфоліо фотографа</title>
+  <meta name="description" content="Портфоліо фотографа: пейзажі, місто, портрети.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container-site header-inner">
+      <a class="logo" href="#hero">Марко <span>Лісовий</span></a>
+      <nav class="main-nav" aria-label="Основна навігація">
+        <ul class="nav-list">
+          <li><a href="#projects">Проєкти</a></li>
+          <li><a href="#about">Про мене</a></li>
+          <li><a href="#gallery">Галерея</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container-site hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Фотограф · Київ</p>
+          <h1>Ловлю світло там, де його ще ніхто не помітив</h1>
+          <p class="lead-text">Мене звати Марко. Знімаю пейзажі, міські сюжети та портрети, шукаю тихі історії у звичайних місцях і розповідаю їх кадр за кадром.</p>
+          <a class="btn-main" href="#projects">Переглянути проєкти</a>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/portrait-photographer.jpg" alt="Ілюстрований портрет фотографа з камерою в руках" width="800" height="1000">
+        </figure>
+      </div>
+    </section>
+
+
+
+
+    <section id="projects" class="section section-alt">
+      <div class="container-site">
+        <h2 class="section-title">Проєкти</h2>
+        <p class="section-sub">Три серії, якими пишаюся найбільше.</p>
+        <div class="cards">
+          <article class="card-project">
+            <img src="assets/project-1-mountains.jpg" alt="Гірський пейзаж у рожево-фіолетових тонах на світанку" width="800" height="600">
+            <div class="card-body-custom">
+              <span class="tag">Пейзаж</span>
+              <h3>Карпатські світанки</h3>
+              <p>Серія з 12 кадрів про ранкове світло в горах.</p>
+            </div>
+          </article>
+          <article class="card-project">
+            <img src="assets/project-2-city.jpg" alt="Вечірнє місто з темними будівлями та теплим заходом" width="800" height="600">
+            <div class="card-body-custom">
+              <span class="tag">Місто</span>
+              <h3>Київ у сутінках</h3>
+              <p>Вечірні вулиці та силуети міста у синю годину.</p>
+            </div>
+          </article>
+          <article class="card-project">
+            <img src="assets/project-3-meadow.jpg" alt="Світлий зелений луг під м’яким небом" width="800" height="600">
+            <div class="card-body-custom">
+              <span class="tag">Природа</span>
+              <h3>Літні луги</h3>
+              <p>Спокійні кадри полів і трав у м’якому світлі.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container-site">
+        <h2 class="section-title">Про мене</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Фотографією захоплююся з 15 років, відколи отримав першу плівкову камеру від діда. Зараз навчаюся за напрямом «Веб-технології» і поєдную любов до візуальних історій з цифровим дизайном.</p>
+            <p>Вірю, що гарний кадр — це терпіння, правильне світло та повага до того, що знімаєш. Працюю з природним освітленням і мінімальною постобробкою.</p>
+          </div>
+          <div class="skills" aria-labelledby="skills-title">
+            <h3 id="skills-title" class="skills-title">Навички та напрямки</h3>
+            <ul class="skills-grid">
+              <li class="skill"><strong>Пейзажна зйомка</strong><span>Світанки, гори, довга витримка</span></li>
+              <li class="skill"><strong>Портрет</strong><span>Студійне та природне світло</span></li>
+              <li class="skill"><strong>Вуличне фото</strong><span>Місто, архітектура, люди</span></li>
+              <li class="skill"><strong>Ретуш</strong><span>Lightroom, Photoshop</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" class="section section-alt">
+      <div class="container-site">
+        <h2 class="section-title">Галерея</h2>
+        <p class="section-sub">Добірка улюблених кадрів за останній рік.</p>
+
+        <div id="galleryCarousel" class="carousel slide gallery-carousel" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+            <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+            <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+            <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="3" aria-label="Слайд 4"></button>
+          </div>
+          <div class="carousel-inner">
+            <figure class="carousel-item active">
+              <img src="assets/gallery-1-sunrise.jpg" class="d-block w-100 slide-img" alt="Світанок над фіолетовими горами з сяйвом сонця">
+              <figcaption class="carousel-caption"><h3>Світанок</h3><p>Перші промені над хребтом.</p></figcaption>
+            </figure>
+            <figure class="carousel-item">
+              <img src="assets/gallery-2-night.jpg" class="d-block w-100 slide-img" alt="Нічне небо з зірками та місяцем над темними пагорбами">
+              <figcaption class="carousel-caption"><h3>Зоряна ніч</h3><p>Довга витримка далеко від міста.</p></figcaption>
+            </figure>
+            <figure class="carousel-item">
+              <img src="assets/gallery-3-forest.jpg" class="d-block w-100 slide-img" alt="Ранковий туман між зеленими лісистими схилами">
+              <figcaption class="carousel-caption"><h3>Ліс у тумані</h3><p>М’яке розсіяне світло.</p></figcaption>
+            </figure>
+            <figure class="carousel-item">
+              <img src="assets/gallery-4-coast.jpg" class="d-block w-100 slide-img" alt="Тепле вечірнє узбережжя з багряним небом">
+              <figcaption class="carousel-caption"><h3>Узбережжя</h3><p>Золота година біля води.</p></figcaption>
+            </figure>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Попередній</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Наступний</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container-site contacts-inner">
+        <div>
+          <h2 class="section-title">Контакти</h2>
+          <p class="section-sub">Напишіть мені, якщо хочете зняти спільний проєкт або просто обговорити світло.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span>Пошта</span><a href="mailto:marko.lisovyi@example.com">marko.lisovyi@example.com</a></li>
+          <li><span>Телефон</span><a href="tel:+380501234567">+380 50 123 45 67</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@marko.lisovyi</a></li>
+          <li><span>GitHub</span><a href="https://github.com/" target="_blank" rel="noopener">github.com/marko-lisovyi</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-site footer-inner">
+      <p>© 2026 Марко Лісовий. Навчальний проєкт.</p>
+      <ul class="nav-list">
+        <li><a href="#hero">Угору</a></li>
+        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
