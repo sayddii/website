@@ -1,13 +1,11 @@
-Практична робота: адаптивний сайт-портфоліо (варіант 13, Фотограф)
+Як відкрити: відкрити index.html у браузері або перейти за посиланням https://sayddii.github.io/website/
 
-Як відкрити: відкрити index.html у браузері (інтернет не потрібен).
+Секції: Header, Here, Projects, About, Gallery, Contacts, Footer.
+Акцентиний колір: #588157
 
-Секції (порядок варіанта 13): Header, Hero, Projects (3 картки), About (з блоком навичок), Gallery (Bootstrap Carousel, 4 слайди), Contacts, Footer.
-Акцентний колір: #588157.
+FlexBbox: header, hero, contacts, footer, navigation.
+Css Grid: .skills-grid, .about-grid. .cards
 
-Flexbox: header, hero, contacts, footer, навігація.
-CSS Grid: блок навичок (.skills-grid), сітка About (.about-grid), сітка карток проєктів (.cards).
+Медіазапити: max-width: 1199px tablet, max-width: 767px phone.
 
-Медіазапити: max-width: 1199px (планшет), max-width: 767px (смартфон).
-
-Bootstrap: використано лише Carousel (css/bootstrap.min.css, js/bootstrap.bundle.min.js, v5.3.3, без змін). Власного JavaScript немає.
+Bootstrap: Carousel - css/bootstrap.min.css - js/bootsrap.boundle.min.js v5.3.3  
