@@ -1,11 +1,15 @@
-Як відкрити: відкрити index.html у браузері або перейти за посиланням https://sayddii.github.io/website/
+Практична робота: сайт-портфоліо фотографа (варіант 13)
 
-Секції: Header, Here, Projects, About, Gallery, Contacts, Footer.
-Акцентиний колір: #588157
+Сайт можна відкрити через index.html або за посиланням: https://sayddii.github.io/website/
 
-FlexBbox: header, hero, contacts, footer, navigation.
-Css Grid: .skills-grid, .about-grid. .cards
+Секції: Header, Hero, Projects, About, Gallery, Contacts, Footer.
+Акцентний колір: #588157
 
-Медіазапити: max-width: 1199px tablet, max-width: 767px phone.
+Flexbox використано в header, hero, contacts, footer і меню.
+CSS Grid використано для навичок (.skills-grid), блоку About (.about-grid) і карток проєктів (.cards).
 
-Bootstrap: Carousel - css/bootstrap.min.css - js/bootsrap.boundle.min.js v5.3.3  
+Медіазапити: до 1199px (планшет) і до 767px (телефон).
+
+Фото в проєктах і галереї можна відкрити на весь екран. Це зроблено через CSS (:target), без JavaScript.
+
+Bootstrap Carousel використано в галереї (bootstrap.min.css і bootstrap.bundle.min.js, версія 5.3.3).
